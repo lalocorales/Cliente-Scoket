@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cliente-Scoket", "Cliente-Scoket\Cliente-Scoket.csproj", "{47CF2BB7-D0D0-4D79-89EA-0B95EACDE56B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47CF2BB7-D0D0-4D79-89EA-0B95EACDE56B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47CF2BB7-D0D0-4D79-89EA-0B95EACDE56B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47CF2BB7-D0D0-4D79-89EA-0B95EACDE56B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47CF2BB7-D0D0-4D79-89EA-0B95EACDE56B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {486AF412-DC37-406D-9D08-6730CAF81E00}
+	EndGlobalSection
+EndGlobal
